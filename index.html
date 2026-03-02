@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Limpeza de estofados, limpeza de vidros e limpeza de box do banheiro. Atendimento rápido, orçamento no WhatsApp!" />
+  <meta name="theme-color" content="#0b5ed7" />
+
+  <link rel="icon" href="img/icon.png" type="image/x-icon">
+
+  <title>Limpeza Profissional | Estofados • Vidros • Box</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- CSS do projeto -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Barra topo -->
+  <header class="topbar py-2 border-bottom">
+    <div class="container d-flex align-items-center justify-content-between gap-3">
+      <div class="d-flex align-items-center gap-2">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <strong class="brand-name">Limpeza Premium</strong>
+      </div>
+
+      <div class="d-none d-md-flex align-items-center gap-3 text-muted small">
+        <span class="d-inline-flex align-items-center gap-2">
+          <i class="bi bi-clock"></i> Sáb e Dom: 08:00–18:00
+        </span>
+        <span class="d-inline-flex align-items-center gap-2">
+          <i class="bi bi-geo-alt"></i> Atendemos na região de Campinas
+        </span>
+      </div>
+
+      <a class="btn btn-primary btn-sm d-none d-md-inline-flex align-items-center gap-2"
+         href="#contato">
+        <i class="bi bi-chat-dots"></i> Orçamento rápido
+      </a>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+        <span class="logo-mini" aria-hidden="true"></span>
+        <span>Limpeza & Higienização</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+              aria-controls="nav" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="#beneficios">Benefícios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">Dúvidas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+
+        <div class="d-lg-none mt-3">
+          <a class="btn btn-primary w-100 d-inline-flex align-items-center justify-content-center gap-2"
+             href="#contato">
+            <i class="bi bi-whatsapp"></i> Chamar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero-section py-4 py-lg-5">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6">
+            <span class="badge text-bg-primary-subtle text-primary border border-primary-subtle mb-3">
+              Atendimento rápido • Orçamento sem enrolação
+            </span>
+
+            <h1 class="display-6 fw-bold mb-3">
+              Limpeza profissional de <span class="text-primary">Estofados</span>, <span class="text-primary">Vidros</span> e <span class="text-primary">Box</span>
+            </h1>
+
+            <p class="lead text-muted mb-4">
+              Remoção de sujeiras e odores, mais higiene e aparência de novo. Ideal para casa, apartamento e empresas.
+            </p>
+
+            <div class="d-flex flex-column flex-sm-row gap-2">
+              <a class="btn btn-primary btn-lg d-inline-flex align-items-center justify-content-center gap-2"
+                 href="#contato">
+                <i class="bi bi-whatsapp"></i> Pedir orçamento agora
+              </a>
+              <a class="btn btn-outline-primary btn-lg d-inline-flex align-items-center justify-content-center gap-2"
+                 href="#servicos">
+                <i class="bi bi-arrow-down"></i> Ver serviços
+              </a>
+            </div>
+
+            <div class="hero-highlights mt-4">
+              <div class="highlight">
+                <i class="bi bi-shield-check"></i>
+                <div>
+                  <strong>Cuidados e segurança</strong>
+                  <div class="text-muted small">Produtos adequados e técnica correta</div>
+                </div>
+              </div>
+              <div class="highlight">
+                <i class="bi bi-stars"></i>
+                <div>
+                  <strong>Resultado visível</strong>
+                  <div class="text-muted small">Ambiente mais limpo e agradável</div>
+                </div>
+              </div>
+              <div class="highlight">
+                <i class="bi bi-phone"></i>
+                <div>
+                  <strong>Atendimento fácil</strong>
+                  <div class="text-muted small">Tudo pelo celular, bem prático</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-card shadow-sm">
+              <div class="hero-card-header">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-droplet-half"></i>
+                  <strong>Serviços mais pedidos</strong>
+                </div>
+                <span class="pill">⭐ Top</span>
+              </div>
+
+              <div class="p-3 p-sm-4">
+                <div class="row g-3">
+                  <div class="col-12 col-sm-6">
+                    <div class="mini-service">
+                      <i class="bi bi-sofa"></i>
+                      <div>
+                        <strong>Limpeza de Estofados</strong>
+                        <p class="text-muted small mb-0">Sofá, cadeira, colchão, banco automotivo</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6">
+                    <div class="mini-service">
+                      <i class="bi bi-window"></i>
+                      <div>
+                        <strong>Limpeza de Vidros</strong>
+                        <p class="text-muted small mb-0">Janelas, sacadas, vitrines, espelhos</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="mini-service">
+                      <i class="bi bi-droplet"></i>
+                      <div>
+                        <strong>Limpeza do Box do Banheiro</strong>
+                        <p class="text-muted small mb-0">Manchas, gordura, encardido e marcas de água</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="alert alert-primary-subtle border border-primary-subtle mt-3 mb-0">
+                  <div class="d-flex gap-2">
+                    <i class="bi bi-lightning-charge"></i>
+                    <div>
+                      <strong>Quer agendar?</strong>
+                      <div class="small text-muted">Mande uma mensagem e respondo rapidinho 😉</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-5 bg-soft">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold mb-2">Serviços</h2>
+          <p class="text-muted mb-0">Escolha o que você precisa — rápido, limpo e bem feito ✅</p>
+        </div>
+
+        <div class="row g-3 g-lg-4">
+          <div class="col-12 col-lg-4">
+            <article class="service-card h-100">
+              <div class="service-icon">
+                <i class="bi bi-sofa"></i>
+              </div>
+              <h3 class="h5 fw-bold">Limpeza de Estofados</h3>
+              <p class="text-muted">
+                Higienização para remover sujeira acumulada, odores e deixar o tecido com aspecto renovado.
+              </p>
+              <ul class="list-check">
+                <li>Sofás, cadeiras e poltronas</li>
+                <li>Colchões e cabeceiras</li>
+                <li>Bancos automotivos (sob consulta)</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-12 col-lg-4">
+            <article class="service-card h-100">
+              <div class="service-icon">
+                <i class="bi bi-window"></i>
+              </div>
+              <h3 class="h5 fw-bold">Limpeza de Vidros</h3>
+              <p class="text-muted">
+                Vidros mais transparentes e sem marcas, com acabamento cuidadoso.
+              </p>
+              <ul class="list-check">
+                <li>Janelas e sacadas</li>
+                <li>Vitrines e espelhos</li>
+                <li>Remoção de marcas e manchas</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-12 col-lg-4">
+            <article class="service-card h-100">
+              <div class="service-icon">
+                <i class="bi bi-droplet"></i>
+              </div>
+              <h3 class="h5 fw-bold">Limpeza do Box</h3>
+              <p class="text-muted">
+                Ideal para tirar encardido, marcas de água e gordura do dia a dia.
+              </p>
+              <ul class="list-check">
+                <li>Box de vidro e trilhos</li>
+                <li>Manchas de água e sabão</li>
+                <li>Acabamento final caprichado</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <div class="cta-strip mt-4">
+          <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+            <div>
+              <h3 class="h5 fw-bold mb-1">Orçamento em poucos minutos 💬</h3>
+              <p class="text-muted mb-0">Preencha o formulário ou chame no WhatsApp.</p>
+            </div>
+            <a class="btn btn-primary btn-lg d-inline-flex align-items-center gap-2"
+               href="#contato">
+              <i class="bi bi-whatsapp"></i> Quero orçamento
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section id="beneficios" class="py-5">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6">
+            <h2 class="fw-bold mb-3">Por que fazer a limpeza profissional?</h2>
+            <p class="text-muted mb-4">
+              Além de melhorar a aparência, a higienização ajuda na rotina e na sensação de bem-estar do ambiente.
+            </p>
+
+            <div class="benefits-grid">
+              <div class="benefit">
+                <i class="bi bi-check2-circle"></i>
+                <div>
+                  <strong>Mais higiene</strong>
+                  <div class="text-muted small">Ambiente mais agradável no dia a dia</div>
+                </div>
+              </div>
+              <div class="benefit">
+                <i class="bi bi-emoji-smile"></i>
+                <div>
+                  <strong>Conforto</strong>
+                  <div class="text-muted small">Estofados com melhor sensação de uso</div>
+                </div>
+              </div>
+              <div class="benefit">
+                <i class="bi bi-house-check"></i>
+                <div>
+                  <strong>Valorização</strong>
+                  <div class="text-muted small">Ajuda a conservar e manter o visual</div>
+                </div>
+              </div>
+              <div class="benefit">
+                <i class="bi bi-clock-history"></i>
+                <div>
+                  <strong>Praticidade</strong>
+                  <div class="text-muted small">Atendimento organizado e rápido</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="info-card shadow-sm">
+              <div class="info-card-top">
+                <i class="bi bi-info-circle"></i>
+                <strong>Como funciona</strong>
+              </div>
+
+              <ol class="steps">
+                <li><strong>Você chama</strong> no WhatsApp ou preenche o formulário.</li>
+                <li><strong>Você envia</strong> as infos (tipo, tamanho/quantidade, região).</li>
+                <li><strong>Eu retorno</strong> com orçamento e agenda disponível.</li>
+                <li><strong>Serviço feito</strong> com cuidado e capricho ✅</li>
+              </ol>
+
+              <div class="small text-muted">
+                Dica: se possível, mande fotos — ajuda muito no orçamento 😉
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="py-5 bg-soft">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold mb-2">Depoimentos</h2>
+          <p class="text-muted mb-0">O que os clientes costumam falar ⭐</p>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="testimonial h-100">
+              <div class="stars" aria-label="5 estrelas">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <p class="mb-3">“Meu sofá ficou com cara de novo! Atendimento rápido e bem caprichado.”</p>
+              <div class="text-muted small">— Anna Carolina</div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="testimonial h-100">
+              <div class="stars" aria-label="5 estrelas">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <p class="mb-3">“Os vidros ficaram bem transparentes, sem marca. Recomendo!”</p>
+              <div class="text-muted small">— Pedo Mattos</div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="testimonial h-100">
+              <div class="stars" aria-label="5 estrelas">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <p class="mb-3">“O box estava bem manchado e saiu tudo. Ficou top!”</p>
+              <div class="text-muted small">— Marcia Silva</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold mb-2">Dúvidas frequentes</h2>
+          <p class="text-muted mb-0">Respostas rápidas pra te ajudar 🙂</p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="accordion" id="faqAcc">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1"
+                          aria-expanded="true" aria-controls="q1">
+                    Quanto tempo demora o serviço?
+                  </button>
+                </h2>
+                <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAcc">
+                  <div class="accordion-body text-muted">
+                    Depende do serviço e do tamanho. No orçamento eu já te passo uma estimativa.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2"
+                          aria-expanded="false" aria-controls="q2">
+                    Preciso mandar fotos?
+                  </button>
+                </h2>
+                <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+                  <div class="accordion-body text-muted">
+                    Não é obrigatório, mas ajuda bastante pra eu calcular o orçamento mais certinho.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3"
+                          aria-expanded="false" aria-controls="q3">
+                    Atende apartamento e empresa?
+                  </button>
+                </h2>
+                <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+                  <div class="accordion-body text-muted">
+                    Sim! Casa, apartamento e empresa (dependendo da região).
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-5 bg-soft">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-5">
+            <h2 class="fw-bold mb-2">Fale comigo</h2>
+            <p class="text-muted mb-4">
+              Preencha o formulário e eu te retorno. Se preferir, clique no WhatsApp e mande mensagem direto 📲
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <i class="bi bi-whatsapp"></i>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <div class="text-muted small">Resposta rápida</div>
+                </div>
+              </div>
+              <div class="contact-card">
+                <i class="bi bi-geo-alt"></i>
+                <div>
+                  <strong>Campinas e Região</strong>
+                  <div class="text-muted small">Atendemos sua cidade/bairro</div>
+                </div>
+              </div>
+              <div class="contact-card">
+                <i class="bi bi-clock"></i>
+                <div>
+                  <strong>Horários</strong>
+                  <div class="text-muted small">Sáb-Dom (08:00–18:00)</div>
+                </div>
+              </div>
+            </div>
+
+            <a id="btnWhats" class="btn btn-primary btn-lg w-100 w-md-auto mt-3 d-inline-flex align-items-center justify-content-center gap-2"
+               href="#"
+               target="_blank" rel="noopener">
+              <i class="bi bi-whatsapp"></i> Abrir WhatsApp
+            </a>
+
+          </div>
+
+          <div class="col-lg-7">
+            <div class="form-card shadow-sm">
+              <div class="form-card-top">
+                <strong>Solicitar orçamento</strong>
+                <span class="text-muted small">Leva menos de 1 minuto</span>
+              </div>
+
+              <form id="leadForm" class="p-3 p-sm-4" novalidate>
+                <div class="row g-3">
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="nome">Seu nome</label>
+                    <input class="form-control" id="nome" name="nome" type="text" placeholder="Nome " required minlength="2" />
+                    <div class="invalid-feedback">Digite seu nome.</div>
+                  </div>
+
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="telefone">WhatsApp (DDD)</label>
+                    <input class="form-control" id="telefone" name="telefone" type="tel" inputmode="tel" placeholder="(19) 99999-9999" required />
+                    <div class="invalid-feedback">Informe um WhatsApp válido.</div>
+                  </div>
+
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="servico">Serviço</label>
+                    <select class="form-select" id="servico" name="servico" required>
+                      <option value="" selected disabled>Selecione…</option>
+                      <option value="Limpeza de Estofados">Limpeza de Estofados</option>
+                      <option value="Limpeza de Vidros">Limpeza de Vidros</option>
+                      <option value="Limpeza do Box do Banheiro">Limpeza do Box do Banheiro</option>
+                    </select>
+                    <div class="invalid-feedback">Selecione um serviço.</div>
+                  </div>
+
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="regiao">Cidade/Bairro</label>
+                    <input class="form-control" id="regiao" name="regiao" type="text" placeholder="Ex: Hortolândia - Centro" required minlength="2" />
+                    <div class="invalid-feedback">Informe sua cidade/bairro.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label" for="mensagem">Detalhes (opcional)</label>
+                    <textarea class="form-control" id="mensagem" name="mensagem" rows="4"
+                              placeholder="Ex: Sofá 3 lugares / vidro da sacada / box com manchas..."></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <button id="btnEnviar" class="btn btn-primary btn-lg w-100 d-inline-flex align-items-center justify-content-center gap-2" type="submit">
+                      <i class="bi bi-send"></i> Enviar e abrir WhatsApp
+                    </button>
+                    <div class="form-text text-muted mt-2">
+                      Ao enviar, a mensagem é montada automaticamente e abre seu WhatsApp.
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-4 border-top">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+      <div class="text-muted small">
+        © <span id="year"></span> Limpeza & Higienização • Todos os direitos reservados
+      </div>
+      <div class="d-flex align-items-center gap-3 small">
+        <a class="link-secondary text-decoration-none" href="#servicos">Serviços</a>
+        <a class="link-secondary text-decoration-none" href="#faq">Dúvidas</a>
+        <a class="link-secondary text-decoration-none" href="#contato">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="toastOk" class="toast" role="status" aria-live="polite" aria-atomic="true">
+      <div class="toast-header">
+        <i class="bi bi-check-circle me-2 text-primary"></i>
+        <strong class="me-auto">Pronto!</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Fechar"></button>
+      </div>
+      <div class="toast-body">
+        Abrindo o WhatsApp com sua mensagem 🙌
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JS do projeto -->
+  <script src="script.js"></script>
+</body>
+</html>
